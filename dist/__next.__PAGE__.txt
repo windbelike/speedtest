@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[38248,["/_next/static/chunks/a5ef301bc245bf1b.js"],"default"]
+3:I[97367,["/_next/static/chunks/2f236954d6a65e12.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"qAFizZQOqzlIJ5gEBL-Y7","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-white py-16 px-4 sm:px-6 lg:px-8","children":["$","div",null,{"className":"max-w-3xl mx-auto","children":[["$","div",null,{"className":"mb-10","children":[["$","h1",null,{"className":"text-4xl font-bold text-stone-900 mb-2 tracking-tight","children":"Speed Test"}],["$","p",null,{"className":"text-stone-500","children":"Check your internet connection speed and location info"}]]}],["$","$L2",null,{}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/a5ef301bc245bf1b.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
